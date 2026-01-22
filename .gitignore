@@ -1,6 +1,6 @@
 !*.html
 *.jar
-out/
+out/*
+target/*
 !target/*.html
-target/
 
