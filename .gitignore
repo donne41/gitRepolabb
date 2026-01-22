@@ -1,0 +1,6 @@
+!*.html
+*.jar
+out/
+!target/*.html
+target/
+
