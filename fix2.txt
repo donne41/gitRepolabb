@@ -1,0 +1,77 @@
+med git bash istället för powershell
+
+git init gitlabb1b
+
+touch readme.md
+echo "duck" > readme.md
+echo "moose" >> readme.md
+echo "cat" >> readme.md
+
+git commit -a -m "inital commit"
+
+git branch feature1
+
+git checkout feature1
+
+laggt till dog, och bytt till mouse "för hand"
+
+git commit -a -m "add dog and changed moose to mouse"
+
+git checkout master
+
+ändrat för hand moose till mammoth
+
+git commit -a -m "change moose to mammoth"
+
+git merge featrue1 --commit
+(Nu fick jag markdown fil grej med <<<<< master >>>> featrue i filen)
+
+git tag extinct
+i "extinct1" esc :wq 
+
+git reset --hard 76721a9
+
+git branch feature2
+ändrat till storbokav på de tre djuren
+
+git commit -a -m "changed to capital, Three animals"
+
+git switch -c feature2
+
+touch fix1.txt
+git add .
+git commit -m "add fix1"
+touch fix2.txt
+git add .
+git commit -m "add fix2"
+
+git checkout master
+inga fix filer.
+
+git log feature2
+
+git cherry-pick d349ef81172
+
+git switch -c cleanup_test
+
+echo "bird" >> readme.md
+git commit -a -m "add bird"
+echo "fish" >> readme.md
+git commit -a -m "add fish"
+echo "snake" >> readme.md
+git commit -a -m "add snake"
+
+git rebase -i head~3
+
+pick bird
+s fish
+s snake
+add bird -> added several animals
+#add fish
+#add snake
+
+echo "turtle" >> readme.md
+git commit -a -m "addid turle"
+
+git commit --amend
+addid turle -> added turtle 
